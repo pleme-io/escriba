@@ -1837,11 +1837,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796989753,
-        "narHash": "sha256-f3Wgh8/wAmbGW5Kbp/O9dahhf/IrD4lbJ1nB5MRLXeQ=",
+        "lastModified": 1797877012,
+        "narHash": "sha256-CdgglOo4TJe/BKNrcELN3kSLKVnLR4cjze0uOCyKdr8=",
         "owner": "pleme-io",
         "repo": "garasu",
-        "rev": "e2ec29d63f152742620555609214e0d4b8c0f88b",
+        "rev": "9b671c2691e0a92e5d43f9922de184f8efaf8dda",
         "type": "github"
       },
       "original": {
