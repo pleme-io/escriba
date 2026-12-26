@@ -3451,11 +3451,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -4247,11 +4247,11 @@
         "tatara-lisp": "tatara-lisp"
       },
       "locked": {
-        "lastModified": 1798116234,
-        "narHash": "sha256-lfhrWSNQFaK9urZQ20zHZz8vfU7HMkt/XITgtHZV9W8=",
+        "lastModified": 1798229912,
+        "narHash": "sha256-gLL8Vwi6hfM7F/ucpZ5VJxULigzfRuF9xQXL/EWhli4=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "8b9b1fd0290b3ffd7f2543e35c59c01ad76d6d43",
+        "rev": "f05d8f964e5f445d384ed5dda67e476b7e37e20d",
         "type": "github"
       },
       "original": {
