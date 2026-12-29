@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798505893,
-        "narHash": "sha256-/vQ8xNueXHL8T1ISkooncVWRqzxWIulA1U450eVmChs=",
+        "lastModified": 1798545968,
+        "narHash": "sha256-MuSvoMTCbaPfZfwcEBJUY3pPogf/e4y2pVeHKcZDYzM=",
         "owner": "pleme-io",
         "repo": "awase",
-        "rev": "7e20cdfff0b4469df4d4c3e3956a3952ebeee658",
+        "rev": "8bad68ed85679dc89e10e441943260d4731a7021",
         "type": "github"
       },
       "original": {
