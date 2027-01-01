@@ -1,5 +1,8 @@
 use("escriba", %i[alias bind command form highlight hook off option theme tune])
 
+@doc """
+escriba: A whole configuration in small: a theme, options, keys, a command and a hook.
+"""
 def escriba()
   [
     theme("nord"),
@@ -17,6 +20,9 @@ def escriba()
   ]
 end
 
+@doc """
+whereami: Says the buffer, the place of the cursor and the mode.
+"""
 def whereami(args)
   message(
     "#{buffer_name} #{cursor_line + 1}:#{cursor_column + 1} #{editor_mode}"
