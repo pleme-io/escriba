@@ -1,3 +1,8 @@
+---
+kind: explanation
+checked: 2026-08-04
+---
+
 # memori (目盛) — the positioning vocabulary
 
 **Status: M2 — three axes typed and proven; TWO of the three wired.**

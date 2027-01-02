@@ -1,3 +1,7 @@
+---
+kind: decision
+---
+
 # Fleet tatara-lisp lineage unification — migration plan
 
 **Directive (user, 2026-06-14):** one tatara-lisp lineage —

@@ -1,3 +1,7 @@
+---
+kind: decision
+---
+
 # escriba — programmability, apply-layer & caixa design
 
 Authoritative plan for making escriba the best highly-pluggable,

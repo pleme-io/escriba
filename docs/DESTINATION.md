@@ -1,3 +1,7 @@
+---
+kind: decision
+---
+
 # escriba: the destination
 
 escriba is the editor that is blue all the way down (operator, 2026-11-07):

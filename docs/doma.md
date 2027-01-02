@@ -1,3 +1,8 @@
+---
+kind: explanation
+checked: 2026-08-13
+---
+
 # doma (土間) — the terminal as a first-class citizen of escriba's pane tree
 
 > **Status: DESIGN.** Nothing in this document is shipped. Every claim about
@@ -99,7 +104,7 @@ Everything below was verified by reading the file named. Nothing is inferred.
 
 The repo's model is stale in two places, and both change this plan materially.
 
-**(a) The courier has LANDED.** `escriba/CLAUDE.md` says the LSP live pump is
+**(a) The courier has LANDED.** `CLAUDE.md` says the LSP live pump is
 *"blocked on the Phase 5 courier"*, that `escriba-runtime` has *"no `tokio`
 dependency"*, and that `Negai::Errand(_)` is *"announced-but-unimplemented"*.
 
@@ -114,7 +119,7 @@ So **the async delivery path exists**, which is the single biggest input to
 this plan. It also means the LSP pump is unblocked; that `pending-lsp:` line
 should be re-checked.
 
-**(b) `shikiri` and the picker are shipped, not backlog.** `escriba/CLAUDE.md`
+**(b) `shikiri` and the picker are shipped, not backlog.** `CLAUDE.md`
 lists `shikiri` 仕切り (container tree) and `escriba-picker` among *"5 missing
 primitives"*. Both exist. The backlog doc needs re-reading against reality
 before it is used to plan anything.

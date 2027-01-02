@@ -1,3 +1,8 @@
+---
+kind: explanation
+checked: 2026-06-22
+---
+
 # escriba plugin substrate — caixa-native, generation-driven, blnvim-parity
 
 > **Destination first.** This document leads with the long-term shape

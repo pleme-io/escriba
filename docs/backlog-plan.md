@@ -1,3 +1,7 @@
+---
+kind: decision
+---
+
 # The escriba backlog — an implementation plan
 
 **Status:** REVISED 2026-08-07 after a four-dimension recon, each sweep
@@ -393,7 +397,7 @@ Phase 0, which depends on nothing:
    `NotFound`/`Unhandled` into `state.messages` so it reaches the status line.
 3. `escriba-buffer`: add a `path → BufferId` index; `open` becomes
    `open_or_focus`.
-4. Test: `escriba/tests/action_dispatch.rs` — dispatching an inert action
+4. Test: `escriba-runtime/tests/action_dispatch.rs` — dispatching an inert action
    yields an observable message. **Record the red run** against a
    deliberately unregistered name before calling it done.
 

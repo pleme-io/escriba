@@ -1,3 +1,7 @@
+---
+kind: receipt
+---
+
 # Insert mode erase keys: the bigger erases (2026-08-09)
 
 **The bigger erases followed the same afternoon.** `<BS>`/`<Del>` landed

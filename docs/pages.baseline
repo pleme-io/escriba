@@ -1,0 +1,4 @@
+# pays: 1 a week, from 0 on 2027-01-02
+# except: CLAUDE.md `escriba/plugin.lisp` because it is a file of each plugin, not of this repo
+# except: docs/plugin-substrate.md `escriba/plugin.lisp` because it is a file of each plugin, not of this repo
+# except: docs/programmability-and-caixa-design.md `escriba/plugin.lisp` because it is a file of each plugin, not of this repo

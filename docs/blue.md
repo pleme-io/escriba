@@ -1,3 +1,8 @@
+---
+kind: explanation
+checked: 2026-11-04
+---
+
 # blue in escriba — two integrations, both shipped
 
 escriba is the strongest of blue's three
@@ -20,7 +25,7 @@ and the build goes red naming the leg.
 
 | Leg | Where | Tier |
 |---|---|---|
-| Highlighting | `escriba-render/src/langs.rs` → registered in `gpu::build_ecosystem` | **LIVE** — a `.b` buffer is painted today |
+| Highlighting | `escriba-ts/src/langs.rs` → registered in `gpu::build_ecosystem` | **LIVE** — a `.b` buffer is painted today |
 | Major mode | `(defmode :name "blue")` in `configs/blnvim-defaults.lisp` | **LIVE** — fills the filetype table the session reads |
 | Language server | `(deflsp :name "blue")` in `catalog/escriba-lspconfig…` | **LIVE** — the session below |
 | Formatter | `(defformatter :filetype "blue")` in `catalog/escriba-conform…` | **LIVE** — `lsp.format` through `FormatRunner` |
@@ -127,7 +132,7 @@ not a symbol and paints as identifier-plus-punctuation (the symbol form
 (`blue-lang-lsp/src/tokens.rs`), classifying the token stream from
 `blue_lang_syntax::lex` — the same lexer the compiler runs. blue took that
 path rather than a tree-sitter grammar for the reason its own
-`docs/NATURALIZE-TREESITTER.md` §2 gives: a second definition of blue's syntax
+`blue/docs/NATURALIZE-TREESITTER.md` §2 gives: a second definition of blue's syntax
 drifts invisibly from the first.
 
 escriba has **two** sources of colour for `.b`: this table, and the server's

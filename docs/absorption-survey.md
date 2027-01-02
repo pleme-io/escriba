@@ -1,3 +1,7 @@
+---
+kind: receipt
+---
+
 # escriba absorption survey
 
 Catalog of what the editor category has built that escriba can absorb, and

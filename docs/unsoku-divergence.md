@@ -1,3 +1,8 @@
+---
+kind: explanation
+checked: 2026-10-26
+---
+
 # unsoku is extracted, unwired, and quietly diverging (2026-08-13, found)
 
 `unsoku` (運足) is a workspace member of THIS repo, published in
