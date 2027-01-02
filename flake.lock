@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798801288,
-        "narHash": "sha256-GDvMY9Vw9rf0ryybaDy6Q+/0PrziUe+X9oq28pwJZBU=",
+        "lastModified": 1798836282,
+        "narHash": "sha256-QMlWGaFAhPgLnEFCw3uCH5MaS7WFSXQGK83n3Lh7Ovk=",
         "owner": "pleme-io",
         "repo": "awase",
-        "rev": "90dd0352bd5fd2b1f9d9de79b90710fca451b34b",
+        "rev": "b76572b06c2919862f6130f5f1bddc4df3b82346",
         "type": "github"
       },
       "original": {
@@ -2813,11 +2813,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798809945,
-        "narHash": "sha256-3LzwmslVZiqNHUINWRtzJzOy05oehetKf9UUnZmua2I=",
+        "lastModified": 1798843665,
+        "narHash": "sha256-yiasWY7kXrvyJf8xFFbHMJbFy6z44EaymyNn+Ayqwi8=",
         "owner": "pleme-io",
         "repo": "hayai",
-        "rev": "2edb2404080aaac4189d8def1c0c05ba664c271a",
+        "rev": "9e80850acbe3f7c4920097f6605bcb5ced2f0aee",
         "type": "github"
       },
       "original": {
@@ -2970,11 +2970,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798811131,
-        "narHash": "sha256-acErze52zxMPKN6dydhKP53tr/jSxnmgcKczIoSZ9/4=",
+        "lastModified": 1798844696,
+        "narHash": "sha256-7wJ6ViQqxSeN50IDwZwJ6nO26Li61mgEmAvyHQEoAH0=",
         "owner": "pleme-io",
         "repo": "irodori",
-        "rev": "9cea34c04f8f04b5f446d85d178476ad9763974c",
+        "rev": "bbf10f239aece2cb39f6dae46cdad222cb52ba9a",
         "type": "github"
       },
       "original": {
@@ -3010,11 +3010,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798814067,
-        "narHash": "sha256-2Fyu9tYOuf5TJaaiQAm3HVc/+LZa5/AhQN9a826NifY=",
+        "lastModified": 1798851559,
+        "narHash": "sha256-c+6BPbeqpkyg7iFSzkQvlWcV+WPO0fNTLDAJtwi20Hk=",
         "owner": "pleme-io",
         "repo": "mojiban",
-        "rev": "5ee5372ab454a326039f2aca3bed310d1301a262",
+        "rev": "f7d9dac4fed1227828da5208033130f57eb33550",
         "type": "github"
       },
       "original": {
